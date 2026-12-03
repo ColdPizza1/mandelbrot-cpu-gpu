@@ -1,0 +1,22 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+
+# Profiling temporary files
+gmon.out
+
+# Generated images
+*.pgm
+*.png
+
+# Build directories
+build/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+.venv/

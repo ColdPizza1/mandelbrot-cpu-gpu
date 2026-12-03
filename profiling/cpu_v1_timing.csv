@@ -1,0 +1,5 @@
+stage,time_ms,percentage
+Initialization,15.026,0.212
+Computation,6317.81,89.0476
+Saving,762.03,10.741
+Total,7094.87,100
