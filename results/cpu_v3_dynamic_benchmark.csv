@@ -1,0 +1,4 @@
+version,optimization,width,height,max_iterations,threads,run,time_ms
+cpu_v3_dynamic,O3,1024,1024,1000,4,1,101.180
+cpu_v3_dynamic,O3,1024,1024,1000,4,2,99.0263
+cpu_v3_dynamic,O3,1024,1024,1000,4,3,104.673

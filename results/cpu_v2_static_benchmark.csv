@@ -1,0 +1,4 @@
+version,optimization,width,height,max_iterations,threads,run,time_ms
+cpu_v2_static,O3,1024,1024,1000,4,1,190.346
+cpu_v2_static,O3,1024,1024,1000,4,2,190.315
+cpu_v2_static,O3,1024,1024,1000,4,3,187.519
