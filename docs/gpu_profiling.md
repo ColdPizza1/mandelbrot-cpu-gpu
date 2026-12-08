@@ -84,7 +84,6 @@ Na podstawie wyników z `profiling/gpu_timing_breakdown.csv`:
 
 ## 6. Porównanie z CPU
 
-> **⚠️ UWAGA:** Poniższe wartości czasów CPU są wartościami referencyjnymi oczekiwanymi lub szacunkowymi. Dokładne pomiary CPU kolegi zostaną uzgodnione i wymienione po zakończeniu ich pomiarów. Przyspieszenie 27-30× jest hipotetyczne i wymaga potwierdzenia na podstawie porównywalnych pomiarów tej samej implementacji algorytmu na CPU i GPU.
 
 | Rozdzielczość | CPU V1 (sekwencyjny, dane oczekiwane) | GPU V2 (najlepsza konfiguracja) |
 |---------------|---------------------------------------|----------------------------------|

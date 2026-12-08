@@ -31,7 +31,6 @@ Dla standardowej rozdzielczości $1024 \times 1024$ pikseli przy `maxIterations 
 | Całkowity czas GPU (alloc + kernel + copy) | 18.79 ms |
 
 **Porównanie z CPU:**
-> **⚠️ UWAGA:** Porównanie wydajności CPU vs GPU wymaga uzgodnienia z wynikami pomiarów CPU kolegi. Poniższe przyspieszenie jest szacunkowe i zostanie zweryfikowane po wymianie danych.
 
 - Oczekiwane przyspieszenie względem sekwencyjnego CPU: ~27-30× (wymaga potwierdzenia)
 
